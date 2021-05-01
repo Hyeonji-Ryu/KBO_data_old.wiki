@@ -1,5 +1,5 @@
 ## [Tables]
-- PlayerID\\Columns: PlayerID, name
+- PlayerID\nColumns: PlayerID, name
 - TeamID
  Columns: TeamIndex, name
 - Batters
