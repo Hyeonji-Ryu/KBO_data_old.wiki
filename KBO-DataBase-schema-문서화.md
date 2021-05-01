@@ -1,11 +1,12 @@
 ## [Tables]
-- PlayerID  Columns: PlayerID, name
-- TeamID
+- PlayerID  
+Columns: PlayerID, name
+- TeamID  
  Columns: TeamIndex, name
-- Batters
+- Batters  
  Columns:
-- Pitchers
+- Pitchers  
  Columns:
-- Scoreboard
+- Scoreboard  
  Columns:
 
